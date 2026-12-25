@@ -64,7 +64,7 @@ Please confirm my order.`;
       message
     )}`;
 
-    window.open(url, "_blank", "noopener,noreferrer");
+    window.location.href = url;
     setWhatsappOpened(true);
   };
 
