@@ -7,7 +7,7 @@ export const STORE_CONFIG = {
   whatsappNumber: "923499395728", // Official IGNITE WhatsApp Business number (+92 349 9395728)
   contactEmail: "hello@igniteprotection.com",
   contactPhone: "+92 349 9395728",
-  contactLocation: "Karachi, Pakistan",
+  contactLocation: "Lahore, Pakistan",
   instagramUrl: "https://instagram.com",
   tiktokUrl: "https://tiktok.com",
   facebookUrl: "https://facebook.com",
@@ -36,7 +36,7 @@ export const PRODUCTS: Product[] = [
     size: "5 Liter",
     volume: "5 Liter",
     category: "Wood Fire Protection Treatment",
-    price: 7490, // Configurable placeholder price
+    price: 2800, // 560 x 5
     coverage: "[Verified Coverage]",
     applicationMethod: "[Verified Method]",
     suitableSurfaces: "[Verified Surfaces]",
@@ -51,7 +51,7 @@ export const PRODUCTS: Product[] = [
     size: "3 Liter",
     volume: "3 Liter",
     category: "Wood Fire Protection Treatment",
-    price: 4990, // Configurable placeholder price
+    price: 1680, // 560 x 3
     coverage: "[Verified Coverage]",
     applicationMethod: "[Verified Method]",
     suitableSurfaces: "[Verified Surfaces]",
@@ -66,7 +66,7 @@ export const PRODUCTS: Product[] = [
     size: "1 Liter",
     volume: "1 Liter",
     category: "Wood Fire Protection Treatment",
-    price: 2490, // Configurable placeholder price
+    price: 560, // 1 Liter base price
     coverage: "[Verified Coverage]",
     applicationMethod: "[Verified Method]",
     suitableSurfaces: "[Verified Surfaces]",

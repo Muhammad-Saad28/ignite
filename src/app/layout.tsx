@@ -17,7 +17,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "IGNITE — Wood Fire Protection & Fire-Retardant Treatment",
+  title: "IGNITE | Wood Fire Protection & Fire-Retardant Treatment",
   description:
     "Protect what matters. Discover IGNITE Wood Fire Retardant, a dedicated wood fire-protection treatment designed to help reduce ignition and flame spread when applied as directed.",
   icons: {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "fire retardant coating",
   ],
   openGraph: {
-    title: "IGNITE — Protect What Matters",
+    title: "IGNITE | Protect What Matters",
     description:
       "Dedicated wood fire-retardant treatment designed to help reduce ignition and flame spread when applied according to specified instructions.",
     type: "website",

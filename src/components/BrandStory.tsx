@@ -27,12 +27,12 @@ export default function BrandStory() {
           <p className="mt-6 text-base leading-relaxed text-[#321B12]/85">
             IGNITE is focused on helping homeowners, builders, and property
             managers take a more proactive approach to wood fire safety. Timber
-            brings warmth and character to every space—and deserves thoughtful
+            brings warmth and character to every space, and deserves thoughtful
             protection.
           </p>
           <p className="mt-4 text-base leading-relaxed text-[#321B12]/85">
             We believe fire-protection planning should be clear, accessible, and
-            grounded in verified product instructions—helping you protect what
+            grounded in verified product instructions, helping you protect what
             matters most.
           </p>
 

@@ -28,8 +28,28 @@ export default function CheckoutModal() {
     e.preventDefault();
     setError("");
 
-    if (!name.trim() || !phone.trim() || !address.trim() || !city.trim()) {
+    const trimmedName = name.trim();
+    const trimmedPhone = phone.trim();
+    const trimmedCity = city.trim();
+    const trimmedAddress = address.trim();
+
+    if (!trimmedName || !trimmedPhone || !trimmedAddress || !trimmedCity) {
       setError("Please fill in all required delivery details.");
+      return;
+    }
+
+    if (!/^[A-Za-z\s]+$/.test(trimmedName)) {
+      setError("Full Name must contain alphabets only.");
+      return;
+    }
+
+    if (!/^[0-9]{10}$/.test(trimmedPhone)) {
+      setError("Phone Number must be exactly 10 digits after +92.");
+      return;
+    }
+
+    if (!/^[A-Za-z\s]+$/.test(trimmedCity)) {
+      setError("City must contain alphabets only.");
       return;
     }
 
@@ -52,7 +72,7 @@ Delivery: ${deliveryText}
 Total: ${formatPrice(total)}
 
 Customer Name: ${name.trim()}
-Phone: ${phone.trim()}
+Phone: +92${phone.trim()}
 City: ${city.trim()}
 Address: ${address.trim()}
 
@@ -164,15 +184,24 @@ Please confirm my order.`;
             >
               Phone Number *
             </label>
-            <input
-              id="checkout-phone"
-              type="tel"
-              required
-              value={phone}
-              onChange={(e) => setPhone(e.target.value)}
-              placeholder="e.g. 0300 1234567"
-              className="mt-1.5 w-full rounded-xl border border-[#D8C2A5] bg-white px-4 py-2.5 text-sm text-[#111111] outline-none transition-colors focus:border-[#F05A28]"
-            />
+            <div className="mt-1.5 flex items-center overflow-hidden rounded-xl border border-[#D8C2A5] bg-white focus-within:border-[#F05A28]">
+              <span className="border-r border-[#D8C2A5] bg-[#F5EBDD]/60 px-3.5 py-2.5 text-sm font-bold text-[#321B12] select-none">
+                +92
+              </span>
+              <input
+                id="checkout-phone"
+                type="tel"
+                inputMode="numeric"
+                required
+                maxLength={10}
+                value={phone}
+                onChange={(e) =>
+                  setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))
+                }
+                placeholder="3001234567"
+                className="w-full bg-transparent px-3.5 py-2.5 text-sm text-[#111111] outline-none"
+              />
+            </div>
           </div>
 
           <div>

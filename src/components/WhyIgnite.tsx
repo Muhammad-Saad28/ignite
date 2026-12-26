@@ -18,7 +18,7 @@ const FEATURES = [
     icon: Sparkles,
     title: "Preserve Natural Beauty",
     description:
-      "Designed to complement wooden surfaces—verify finish compatibility per product specifications.",
+      "Designed to complement wooden surfaces. Verify finish compatibility per product specifications.",
   },
   {
     icon: CheckCircle2,

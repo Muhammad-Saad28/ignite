@@ -177,7 +177,7 @@ export default function FeaturedProduct() {
           </div>
         </div>
 
-        {/* CATEGORY 1: WOOD PROTECTION — AVAILABLE NOW */}
+        {/* CATEGORY 1: WOOD PROTECTION (AVAILABLE NOW) */}
         {(activeCategory === "all" || activeCategory === "wood") && (
           <div id="wood-protection" className="mt-12">
             <div className="flex flex-wrap items-center justify-between gap-3">
@@ -191,7 +191,7 @@ export default function FeaturedProduct() {
                   </span>
                 </div>
                 <h3 className="font-display mt-2 text-2xl font-extrabold text-[#321B12] sm:text-3xl">
-                  WOOD PROTECTION — IGNITE Wood Fire Retardant
+                  WOOD PROTECTION: IGNITE Wood Fire Retardant
                 </h3>
               </div>
             </div>
@@ -204,7 +204,7 @@ export default function FeaturedProduct() {
           </div>
         )}
 
-        {/* CATEGORY 2: STEEL PROTECTION — COMING SOON */}
+        {/* CATEGORY 2: STEEL PROTECTION (COMING SOON) */}
         {(activeCategory === "all" || activeCategory === "steel") && (
           <div id="steel-protection" className="mt-16">
             <div className="overflow-hidden rounded-3xl border border-[#321B12]/20 bg-[#111111] text-[#F5EBDD] shadow-xl">

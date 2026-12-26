@@ -99,33 +99,6 @@ export default function Footer() {
                 <span>{STORE_CONFIG.contactLocation}</span>
               </li>
             </ul>
-
-            <div className="mt-5 flex items-center gap-4 text-xs font-semibold tracking-wider uppercase">
-              <a
-                href={STORE_CONFIG.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#D8C2A5] transition-colors hover:text-[#F05A28]"
-              >
-                Instagram
-              </a>
-              <a
-                href={STORE_CONFIG.tiktokUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#D8C2A5] transition-colors hover:text-[#F05A28]"
-              >
-                TikTok
-              </a>
-              <a
-                href={STORE_CONFIG.facebookUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#D8C2A5] transition-colors hover:text-[#F05A28]"
-              >
-                Facebook
-              </a>
-            </div>
           </div>
         </div>
 
